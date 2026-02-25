@@ -1,0 +1,1 @@
+this project i learn basic typescript with html and css
